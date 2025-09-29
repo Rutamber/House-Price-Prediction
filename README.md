@@ -29,7 +29,8 @@ The index of the house and its predicted price is then stored in another file ti
 The code also calculates and displays the **MAE** (Mean Absolute Error) that is, in simpler terms how *off* the data is in terms of USD. More the data provided, smaller is the MAE.
 The current MAE of the given data is **$13,612** that is the price of the houses may be off by $13.6k approx.
 
-![like here](image.png)
+<img width="587" height="33" alt="image" src="https://github.com/user-attachments/assets/543e724e-154b-4e59-b53b-d2489f327ea1" />
+
 
 # Tech Stack 🔧:
 - Python 
